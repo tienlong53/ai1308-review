@@ -3,6 +3,6 @@ def predict(scores):
     """Nhãn có điểm cao nhất trong dict {nhãn:điểm}."""
     label = max(scores,key=scores.get)
     if scores[label] < THRESHOLD:
-        return "unkown"
+        return "unknown"
     return label 
 
